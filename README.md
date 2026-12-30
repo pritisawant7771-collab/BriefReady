@@ -270,3 +270,16 @@ BriefReady aims to make requirement clarification a structured, transparent, and
 ---
 
 *BriefReady — Clarity Before Development. Confidence Before Coding.*
+## Screenshots
+
+### 1. Dashboard
+![BriefReady Dashboard](screenshots/dashboard.png)
+
+### 2. Brief Overview
+![Brief Overview](screenshots/brief-overview.png)
+
+### 3. Brief Analysis
+![Brief Analysis](screenshots/brief-analysis.png)
+
+### 4. Client Questionnaire
+![Client Questionnaire](screenshots/brief-questionnaire.png)
