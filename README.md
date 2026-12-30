@@ -273,13 +273,17 @@ BriefReady aims to make requirement clarification a structured, transparent, and
 ## Screenshots
 
 ### 1. Dashboard
-![BriefReady Dashboard](screenshots/dashboard.png)
+
+![BriefReady Dashboard](./screenshots/dashboard.png)
 
 ### 2. Brief Overview
-![Brief Overview](screenshots/brief-overview.png)
+
+![Brief Overview](./screenshots/brief-overview.png)
 
 ### 3. Brief Analysis
-![Brief Analysis](screenshots/brief-analysis.png)
+
+![Brief Analysis](./screenshots/brief-analysis.png)
 
 ### 4. Client Questionnaire
-![Client Questionnaire](screenshots/brief-questionnaire.png)
+
+![Client Questionnaire](./screenshots/brief-questionnaire.png)
