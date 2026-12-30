@@ -283,3 +283,33 @@ BriefReady aims to make requirement clarification a structured, transparent, and
 
 ### 4. Client Questionnaire
 ![Client Questionnaire](brief-questionnaire.png.jpeg)
+## Testing & Verification
+
+BriefReady was tested using multiple sample project requests to verify its core workflow.
+
+### Functional Tests
+
+- Project brief generation — Successful
+- Explicit and unclear requirement classification — Successful
+- Missing detail identification — Successful
+- Priority and risk analysis — Successful
+- Client questionnaire generation — Successful
+- Client response submission and brief update — Tested
+- Brief history — Tested
+- Brief comparison — Tested
+- PDF export — Tested
+- Live deployment on Render — Verified
+
+### Test Scenarios
+
+1. Online Learning Platform — Generated a structured project brief with missing details, risks, priorities, and client questions.
+2. Food Delivery Platform — Generated a second brief and used it for comparison testing.
+
+### Known Limitations
+
+- Analysis is keyword and rule-based, not powered by an LLM.
+- Readiness score is a heuristic indicator.
+- Browser localStorage stores history locally on the user's device.
+- Requirements are not independently verified.
+
+Testing confirms the core prototype workflow. It does not establish production readiness or guarantee requirement completeness.
